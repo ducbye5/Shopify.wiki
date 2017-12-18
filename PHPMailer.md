@@ -40,3 +40,6 @@ else
 }
 ```
 ## Các lỗi và cách khắc phục
+**Lỗi : SMTP Error: Could not connect to SMTP host**
+*Cách sửa* 
+
