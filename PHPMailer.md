@@ -1,8 +1,8 @@
 ## Thư viện sử dụng
 [Download](https://www.facebook.com/)
 ## Code
-
-`include "testgmail/class.phpmailer.php"; 
+```php
+include "testgmail/class.phpmailer.php"; 
 include "testgmail/class.smtp.php"; 
  
 $mail = new PHPMailer();
@@ -37,6 +37,6 @@ if(!$mail->Send())
 else
 {
 	echo "<h1>Send mail thanh cong</h1>";
-}`
-
+}
+```
 ## Các lỗi và cách khắc phục
