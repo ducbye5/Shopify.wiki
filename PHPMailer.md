@@ -44,6 +44,7 @@ else
 
 - Các bạn truy cập địa chỉ gmail gửi đi và chọn **setting** ->**Chuyển tiếp và POP/IMAP**->**Trạng thái : Đã bật IMAP**->**Bật IMAP**->**Save**
 - Sau đó ấn vào biểu tưởng Avatar chọn **Tài khoản của tôi**->**Đăng nhập vào bảo mật**->**Hoạt động của thiết bị và sự kiện bảo mật**->**Cho phép ứng dụng kém an toàn: BẬT**->*Lưu ý phải kéo cái thanh scoll thành màu xanh(enable) thì mới dc nhé*
+- vào Xampp truy cập php.ini tìm dòng *;extension=php_openssl.dll* và xóa dấu **;** sau đó save lại
 
 **Lỗi : SMTP ERROR: Failed to connect to server: Connection refused (0) host**
 
