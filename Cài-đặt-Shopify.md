@@ -9,4 +9,5 @@
 - Ấn **oke** để lưu thay đổi
 ## Bước 2: Cài đặt Git
 
-- Các bạn download Git từ link sau 
+- Các bạn download Git từ link sau : [Dowload Git](https://git-scm.com/downloads)
+- Các bạn có thể xem hướng dẫn cài đặt ở đây : [Cài đặt Git](https://freetuts.net/cai-dat-git-tren-windows-1063.html)
