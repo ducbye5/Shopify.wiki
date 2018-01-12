@@ -7,7 +7,13 @@
 - Chọn **Environments Variables**
 - Tìm dòng **PATH** ở phần **System variables** và thêm vào cuối đoạn *value* ở dòng đó đoạn text sau ;C:\Program Files\Theme Kit\
 - Ấn **oke** để lưu thay đổi
-## Bước 2: Cài đặt Git
+## Bước 2: Tải bản thực thi môi trường của shopify
+- Các bạn truy cập link sau : [Download environment](https://shopify.github.io/themekit/)
+- Tìm đến mục **Manual Installation** và chọn phần phù hợp với hệ điều hành của máy (Mình đang giới thiệu cài đặt trên hệ điều hành Window)
+## Bước 3: Cài đặt Git
 
 - Các bạn download Git từ link sau : [Dowload Git](https://git-scm.com/downloads)
 - Các bạn có thể xem hướng dẫn cài đặt ở đây : [Cài đặt Git](https://freetuts.net/cai-dat-git-tren-windows-1063.html)
+## Bước 4: Tạo tài khoản
+- Các bạn vào trang sau để đăng kí tài khoản (1 tài khoản có thể sử dụng để tạo nhiều site và ko giới hạn thời gian site tồn tại) : [Create Account](https://www.shopify.com/partners)
+- Vào mục Partner Login để đăng nhập và đăng kí 1 tài khoản
