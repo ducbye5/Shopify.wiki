@@ -29,5 +29,7 @@
 - Download code : gõ lệnh **theme download** (Lần đầu download sẽ hơi lâu, từ lần sau sẽ nhanh hơn)
 - Lệnh thực hiện thay đổi : **theme watch** (Lệnh này sẽ đẩy code đã dc edit về server tự động khi có thay đổi vì vậy bạn phải luôn để cmd và ko tắt đi. Nếu tắt đi bạn sẽ cần phải thực hiện lại **theme download** và **theme watch**)
 - Các bạn có thể sử dụng bất kì phần mêm nào để code và sửa code (sublimeText, dreamwweaver,notepad++,..)
+## Bước 6 : Lấy và đổi password truy cập site
+- Các bạn vào **Online Store** ở menu trái site và chọn **preferences**. Trong phần password page các bạn có thể bỏ dấu tích để cho phép mọi người có thể truy cập site mà ko cần password, Site sẽ hoạt động trên mạng như 1 host free. Hoặc để bảo vệ site các bạn có thể đặt password và thay đổi password sao cho dễ nhớ
 ## Tài liệu tham khảo
 - [Link hướng dẫn bằng tiếng anh](https://shopify.github.io/themekit/)
