@@ -1,1 +1,1 @@
-Các tài liệu liên quan đến Shopyfile
+Các tài liệu liên quan đến Shopify
